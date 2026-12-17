@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portal de acompanhamento do processo de regularização da Gelo Fênix.">
+  <title>Gelo Fênix | Portal do Cliente</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Gelo Fênix - início">
+      <span class="brand-mark">✦</span>
+      <span><strong>GELO FÊNIX</strong><small>PORTAL DO CLIENTE</small></span>
+    </a>
+    <span class="secure-label"><span class="dot"></span> Acompanhamento de regularização</span>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">ÁREA DO CLIENTE</p>
+        <h1>Olá, Alessandra.</h1>
+        <p>Acompanhe por aqui o andamento dos serviços de assessoria e licenciamento da Gelo Fênix.</p>
+        <div class="hero-meta"><span>Processo de regularização</span><span class="meta-separator">•</span><span>Rio de Janeiro – RJ</span></div>
+      </div>
+      <div class="hero-symbol" aria-hidden="true"><span>✦</span></div>
+    </section>
+
+    <section class="summary-grid" aria-label="Resumo do contrato">
+      <article class="summary-card"><span class="card-label">Valor contratado</span><strong id="contractTotal">R$ 15.000,00</strong><small>Conforme contrato de prestação de serviços</small></article>
+      <article class="summary-card"><span class="card-label">Total pago</span><strong id="paidTotal">R$ 0,00</strong><small id="paidCaption">Nenhum pagamento registrado neste portal</small></article>
+      <article class="summary-card"><span class="card-label">Saldo contratual</span><strong id="balanceTotal">R$ 15.000,00</strong><small>Não inclui taxas e despesas de terceiros</small></article>
+    </section>
+
+    <section class="panel progress-panel">
+      <div class="section-heading"><div><p class="eyebrow">VISÃO GERAL</p><h2>Andamento dos serviços</h2></div><span class="status-pill" id="overallStatus">Em acompanhamento</span></div>
+      <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+      <div class="progress-caption"><span id="progressText">0 de 5 etapas concluídas</span><span id="progressPercent">0%</span></div>
+      <div class="service-list" id="serviceList"></div>
+    </section>
+
+    <section class="two-columns">
+      <article class="panel payment-panel">
+        <div class="section-heading"><div><p class="eyebrow">FINANCEIRO</p><h2>Pagamentos</h2></div><span class="icon-chip">R$</span></div>
+        <div class="payment-highlight">
+          <div><span class="muted-label">Saldo a pagar</span><strong id="balanceLarge">R$ 15.000,00</strong></div>
+          <div class="payment-progress"><div id="paymentFill"></div></div>
+          <div class="payment-legend"><span id="paymentPercent">0% quitado</span><span id="paymentCount">0 pagamentos</span></div>
+        </div>
+        <div class="contract-payment"><strong>Condição prevista em contrato</strong><p>Entrada de 33,33% na assinatura (R$ 4.999,50). O saldo restante será fracionado no início das duas fases finais, conforme alinhamento entre as partes.</p></div>
+        <h3 class="subheading">Histórico de pagamentos</h3>
+        <div id="paymentHistory" class="history"><p class="empty-state">Nenhum pagamento foi lançado até o momento.</p></div>
+        <p class="small-note">Os registros exibidos dependem da atualização da responsável pelo atendimento. Taxas públicas, ART/RRT, cartório, publicações e custos de terceiros não estão incluídos no valor contratual.</p>
+      </article>
+
+      <article class="panel details-panel">
+        <div class="section-heading"><div><p class="eyebrow">DOCUMENTAÇÃO</p><h2>Contrato de serviços</h2></div><span class="icon-chip">PDF</span></div>
+        <p class="detail-intro">Resumo do instrumento que estabelece os serviços, valores e condições acordados.</p>
+        <div class="contract-facts">
+          <div><span>Contratante</span><strong>Gelo Fênix</strong></div>
+          <div><span>Contratada</span><strong>Gabriella Alves da Cunha</strong></div>
+          <div><span>Objeto</span><strong>Assessoria e licenciamento</strong></div>
+          <div><span>Valor total</span><strong>R$ 15.000,00</strong></div>
+        </div>
+        <p class="detail-intro"><strong>O contrato assinado é enviado diretamente à cliente</strong>, por conter dados pessoais.</p>
+        <p class="privacy-note">Este portal apresenta informações resumidas para acompanhamento. O contrato assinado contém os termos integrais.</p>
+      </article>
+    </section>
+
+    <section class="panel contact-panel">
+      <div><p class="eyebrow">PRECISA DE AJUDA?</p><h2>Estamos acompanhando cada etapa.</h2><p>Em caso de dúvidas sobre documentos, exigências ou pagamentos, entre em contato com a responsável técnica.</p></div>
+      <a class="button button-light" href="mailto:">Entrar em contato <span>→</span></a>
+    </section>
+    <footer><span>GELO FÊNIX · PORTAL DO CLIENTE</span><span>Informações sujeitas à atualização.</span></footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
